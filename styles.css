@@ -87,3 +87,20 @@ button:active {
 
   }
 }
+
+/* Ajuste responsivo para celular */
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+img,video{max-width:100%;height:auto}
+input,button,select,textarea{max-width:100%}
+@media(max-width:768px){
+ body{margin-left:0!important;margin-right:0!important;padding-left:16px!important;padding-right:16px!important;justify-content:center!important}
+ h1{font-size:clamp(32px,11vw,54px)!important;line-height:1.05!important}
+ h2{font-size:clamp(24px,8vw,36px)!important}
+ p{font-size:16px!important;line-height:1.5!important}
+ div,section,main,form{max-width:100%!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+ input{width:100%!important}
+ button{max-width:100%!important}
+ .calculator{margin:0 auto!important}
+ .footer{margin-left:0!important;text-align:center!important}
+}
